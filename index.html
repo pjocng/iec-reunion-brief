@@ -354,8 +354,8 @@ html{scroll-behavior:smooth}
     ["a12","Chukwudi","Ask the group for volunteers to briefly share a life lesson or story at the dinner, and list them"],
     ["a13","Chukwudi","Ask the group for anyone willing to perform at the dinner"],
     ["a14","Chuks","Check for mock gifts to present to recognition winners"],
-    ["a15","TBD","Post the voting link for the recognition categories on Thursday 10 December"],
-    ["a16","Benin alumni","Present the digital board to the school and send photos and videos before the reunion"],
+    ["a15","Chukwudi","Post the voting link for the recognition categories on Thursday 10 December"],
+    ["a16","Zeme & Acharmer","Present the digital board to the school in Benin (led by Zeme) and get the photos and videos to us before the reunion. Acharmer communicates with the Benin alumni for the committee"],
     ["a17","Event coordinator","Meet all vendors at the venue a day before the event"]
   ];
   const STATUSES = ["Not started","In progress","Done"];
@@ -378,8 +378,7 @@ html{scroll-behavior:smooth}
   ];
   const questions = [
     ["q2","Is the ₦4,676,425 balance enough for the remaining budget? (see Budget once costs are in)"],
-    ["q7","Who posts the recognition voting link on Thursday?"],
-    ["q8","Who coordinates the Benin alumni for the digital board presentation, and by what date do we need the photos and videos?"],
+    ["q8","By what date do we need the digital board photos and videos from Benin?"],
     ["q9","Where in the dinner program do the digital board photos and videos play?"],
     ["q3","Which nice-to-haves, if any, can we afford?"],
     ["q4","Dinner timings after 7:00 PM, to be set with the MC"],
@@ -387,7 +386,7 @@ html{scroll-behavior:smooth}
     ["q6","Yearbook: are we producing one from the data the set has already submitted (still being collected)? If so, who owns it and what is the deadline?"]
   ];
 
-  const state = {costs:{}, status:{}, qdone:{}, owner:"All"};
+  const state = {costs:{}, status:{a1:"In progress",a2:"Done",a3:"Done",a4:"In progress",a5:"In progress",a6:"Done",a12:"Done",a13:"Done"}, qdone:{}, owner:"All"};
   let db = null;
   const $ = s => document.querySelector(s);
   const el = (tag, cls, text) => { const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; };
