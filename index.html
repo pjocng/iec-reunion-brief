@@ -193,10 +193,10 @@ html{scroll-behavior:smooth}
       <h2 id="h-ov">Where we stand</h2>
       <span class="sync" id="sync">Connecting…</span>
     </div>
-    <p class="lead muted">₦26,988,000 raised so far. The ₦2.1M balance was reported on 28 November, before the latest payments, and needs updating. Only the MC (50% paid) and LASMA (not paid) still carry a balance. The set is also giving our secondary school a digital board worth ₦1,000,000.</p>
+    <p class="lead muted">₦26,988,000 raised and ₦22,311,575 spent so far, leaving a balance of ₦4,676,425. Only the MC (50% paid) and LASMA (not paid) still carry a balance. The set is also giving our secondary school a digital board worth ₦1,000,000.</p>
     <div class="tiles">
       <div class="tile" style="--c:var(--navy)"><span class="k">Raised</span><span class="v num">₦26.99M</span><span class="s">₦26,988,000 so far</span></div>
-      <div class="tile" style="--c:var(--green)"><span class="k">Balance</span><span class="v num">₦2.1M</span><span class="s">As of 28 Nov, before latest payments</span></div>
+      <div class="tile" style="--c:var(--green)"><span class="k">Balance</span><span class="v num">₦4.68M</span><span class="s">₦4,676,425 after ₦22,311,575 spent</span></div>
       <div class="tile" style="--c:var(--maroon)"><span class="k">Shortfall, essentials</span><span class="v num" id="t-short">–</span><span class="s" id="t-short-s">Enter costs in Budget</span></div>
       <div class="tile" style="--c:var(--gold)"><span class="k">Actions done</span><span class="v num" id="t-done">0 / 17</span><span class="s" id="t-done-s">Update status in Actions</span></div>
     </div>
@@ -231,11 +231,11 @@ html{scroll-behavior:smooth}
       <div class="sumgrid">
         <div><span class="k">Essentials needed (A + B)</span><span class="v num" id="s-ess">₦0</span></div>
         <div><span class="k">With nice-to-haves included</span><span class="v num" id="s-all">₦0</span></div>
-        <div><span class="k">Balance available (28 Nov)</span><span class="v num">₦2,100,000</span></div>
+        <div><span class="k">Balance available</span><span class="v num">₦4,676,425</span></div>
         <div><span class="k" id="s-short-k">Shortfall</span><span class="v num" id="s-short">₦0</span></div>
       </div>
       <div class="bar" aria-hidden="true"><i id="s-bar" style="width:0%"></i></div>
-      <p class="note" id="s-note">Bar shows the planned spend against the ₦2.1M balance.</p>
+      <p class="note" id="s-note">Bar shows the planned spend against the ₦4,676,425 balance.</p>
     </div>
   </section>
 
@@ -308,7 +308,7 @@ html{scroll-behavior:smooth}
 
 <script>
 (function(){
-  const BALANCE = 2100000;
+  const BALANCE = 4676425;
   const vendors = [
     ["Hall","Dinner","Paid in full","ok"],
     ["Pitch","Morning event","Paid in full","ok"],
@@ -377,7 +377,7 @@ html{scroll-behavior:smooth}
     ["10:00 PM","After party","","var(--maroon)",true]
   ];
   const questions = [
-    ["q2","What is the balance now, after the latest payments (DJs, decor, violinist, canapés, grills, ambulance, photography, hype man)? Is it enough for the remaining budget?"],
+    ["q2","Is the ₦4,676,425 balance enough for the remaining budget? (see Budget once costs are in)"],
     ["q7","Who posts the recognition voting link on Thursday?"],
     ["q8","Who coordinates the Benin alumni for the digital board presentation, and by what date do we need the photos and videos?"],
     ["q9","Where in the dinner program do the digital board photos and videos play?"],
@@ -442,7 +442,7 @@ html{scroll-behavior:smooth}
     else { sk.textContent="Left over after essentials"; sv.textContent=naira(-gapEss); sv.style.color="var(--green)"; }
     const bar=$("#s-bar"); const pct=Math.min(100, all/BALANCE*100);
     bar.style.width=pct+"%"; bar.classList.toggle("over", all>BALANCE);
-    $("#s-note").textContent = all===0 ? "Bar shows the planned spend against the ₦2.1M balance." :
+    $("#s-note").textContent = all===0 ? "Bar shows the planned spend against the ₦4,676,425 balance." :
       (all>BALANCE ? "Planned spend including nice-to-haves is "+naira(all)+", which is "+naira(gapAll)+" over the balance." :
        "Planned spend including nice-to-haves is "+naira(all)+", "+Math.round(all/BALANCE*100)+"% of the balance.");
     const t=$("#t-short"), ts=$("#t-short-s");
