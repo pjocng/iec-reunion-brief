@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -170,7 +170,7 @@ html{scroll-behavior:smooth}
     <div class="txt">
       <div class="eyebrow">IEC '06 Old Students · 20 Years of Friendship</div>
       <h1>Reunion Planning Brief</h1>
-      <p class="sub">Committee meeting of 28 November 2026 · Finance, budget, actions and program</p>
+      <p class="sub">Updated after the December committee meeting · Finance, budget, actions and program</p>
     </div>
   </div>
 </header>
@@ -193,12 +193,12 @@ html{scroll-behavior:smooth}
       <h2 id="h-ov">Where we stand</h2>
       <span class="sync" id="sync">Connecting…</span>
     </div>
-    <p class="lead muted">₦18.9M raised from donations, ₦2.1M left after expenses. Four vendors still carry a balance, and the remaining budget below shows how much more we need to wrap up.</p>
+    <p class="lead muted">₦18.9M raised from donations. The ₦2.1M balance was reported on 28 November, before the latest payments, and needs updating. Only the MC (50% paid) and LASMA (not paid) still carry a balance. The set is also giving our secondary school a digital board worth ₦1,000,000.</p>
     <div class="tiles">
       <div class="tile" style="--c:var(--navy)"><span class="k">Raised</span><span class="v num">₦18.9M</span><span class="s">From donations</span></div>
-      <div class="tile" style="--c:var(--green)"><span class="k">Balance</span><span class="v num">₦2.1M</span><span class="s">After expenses so far</span></div>
+      <div class="tile" style="--c:var(--green)"><span class="k">Balance</span><span class="v num">₦2.1M</span><span class="s">As of 28 Nov, before latest payments</span></div>
       <div class="tile" style="--c:var(--maroon)"><span class="k">Shortfall, essentials</span><span class="v num" id="t-short">–</span><span class="s" id="t-short-s">Enter costs in Budget</span></div>
-      <div class="tile" style="--c:var(--gold)"><span class="k">Actions done</span><span class="v num" id="t-done">0 / 13</span><span class="s" id="t-done-s">Update status in Actions</span></div>
+      <div class="tile" style="--c:var(--gold)"><span class="k">Actions done</span><span class="v num" id="t-done">0 / 17</span><span class="s" id="t-done-s">Update status in Actions</span></div>
     </div>
   </section>
 
@@ -213,13 +213,17 @@ html{scroll-behavior:smooth}
         <tbody id="vendors"></tbody>
       </table>
     </div>
+    <div class="day" style="border-top:4px solid var(--gold)">
+      <h3>School project: digital board, ₦1,000,000</h3>
+      <p>The set is giving our secondary school a digital board. Alumni based in Benin will present it to the school and send photos and videos before the reunion, so we can play them on the projector.</p>
+    </div>
   </section>
 
   <section id="budget" aria-labelledby="h-bud">
     <div class="sec-head">
       <div style="display:grid;gap:4px">
         <h2 id="h-bud">Remaining budget</h2>
-        <p class="muted lead">Olamide fills in each cost. Totals and the shortfall update as you type, and everyone with the link sees the same figures.</p>
+        <p class="muted lead">Olamide fills in each cost. Totals and the shortfall update as you type, and everyone with the link sees the same figures. The photography, ambulance, after-party grills and hype man are now paid in full, so they no longer appear here.</p>
       </div>
     </div>
     <div class="budget" id="budget-groups"></div>
@@ -227,7 +231,7 @@ html{scroll-behavior:smooth}
       <div class="sumgrid">
         <div><span class="k">Essentials needed (A + B)</span><span class="v num" id="s-ess">₦0</span></div>
         <div><span class="k">With nice-to-haves included</span><span class="v num" id="s-all">₦0</span></div>
-        <div><span class="k">Balance available</span><span class="v num">₦2,100,000</span></div>
+        <div><span class="k">Balance available (28 Nov)</span><span class="v num">₦2,100,000</span></div>
         <div><span class="k" id="s-short-k">Shortfall</span><span class="v num" id="s-short">₦0</span></div>
       </div>
       <div class="bar" aria-hidden="true"><i id="s-bar" style="width:0%"></i></div>
@@ -240,7 +244,7 @@ html{scroll-behavior:smooth}
       <h2 id="h-act">Action items</h2>
       <div class="chips" id="owner-chips" role="group" aria-label="Filter by owner"></div>
     </div>
-    <div class="progress"><div class="bar" aria-hidden="true"><i id="a-bar" style="width:0%"></i></div><span class="num muted" id="a-count">0 of 13 done</span></div>
+    <div class="progress"><div class="bar" aria-hidden="true"><i id="a-bar" style="width:0%"></i></div><span class="num muted" id="a-count">0 of 17 done</span></div>
     <div class="card scroll">
       <table>
         <thead><tr><th>#</th><th>Owner</th><th>Action</th><th>Status</th></tr></thead>
@@ -263,9 +267,10 @@ html{scroll-behavior:smooth}
     <div class="days">
       <article class="day" data-day="d1">
         <h3>Day 1: Welcome evening</h3>
-        <div class="meta"><span class="pill warn">Venue TBD: VI Phase 1 or Ikoyi</span><span class="pill info">Starts 6:00 PM</span></div>
+        <div class="meta"><span class="pill ok">Oasis Pool Bar, Heliconia Park Building, inside Eko Atlantic</span><span class="pill info">6:00 PM to 10:00 PM</span></div>
         <ul>
           <li>Music and networking</li>
+          <li>Mini bites and water, sponsored by the set</li>
           <li>Handover and sports T-shirt pickup</li>
           <li>Everyone settles their bills</li>
         </ul>
@@ -279,11 +284,13 @@ html{scroll-behavior:smooth}
           <li>Sports and games by house colour, with points awarded and winners announced</li>
           <li>Water and light bites</li>
         </ol>
+        <p class="note">An ambulance is on site (paid), with blood sugar, blood pressure and BMI checks.</p>
       </article>
       <article class="day" data-day="d2d">
         <h3>Day 2: Dinner</h3>
-        <div class="meta"><span class="pill ok">Syrian Club, same as the morning</span><span class="pill info">6:00 PM to 10:00 PM</span><span class="pill info">After party 10:00 PM to 12:00 AM</span></div>
+        <div class="meta"><span class="pill ok">Syrian Club, same as the morning</span><span class="pill info">6:00 PM to 10:00 PM</span><span class="pill info">After party 10:00 PM to 12:00 AM</span><span class="pill warn">Colours: black, gold and off-white</span></div>
         <ul class="timeline" id="dinner"></ul>
+        <p class="note">Recognition awards are presented in rounds throughout the dinner, not in one block. Chuks is sourcing mock gifts for the winners. The digital board photos and videos from Benin will play on the projector; the slot is still to be agreed.</p>
       </article>
     </div>
   </section>
@@ -306,10 +313,16 @@ html{scroll-behavior:smooth}
     ["Hall","Dinner","Paid in full","ok"],
     ["Pitch","Morning event","Paid in full","ok"],
     ["DJ","Morning event","Paid in full","ok"],
-    ["DJ","Dinner","50% paid, balance due","warn"],
+    ["DJ","Dinner","Paid in full","ok"],
     ["MC","Dinner","50% paid, balance due","warn"],
     ["Food & cocktails","Dinner","Paid in full","ok"],
-    ["Decoration","Dinner","80% paid, balance due","warn"],
+    ["Canapés","Dinner","Paid in full","ok"],
+    ["Decoration","Dinner","Paid in full","ok"],
+    ["Violinist","Dinner","Paid in full","ok"],
+    ["Photography","All","Paid in full","ok"],
+    ["Hype man","Dinner","Paid in full","ok"],
+    ["After-party grills","After party","Paid in full","ok"],
+    ["Ambulance (sugar, BP and BMI checks)","Morning event","Paid in full","ok"],
     ["T-shirts","All","Paid in full","ok"],
     ["Liquor","Dinner","Paid in full","ok"],
     ["Content & reels","All","Paid in full","ok"],
@@ -318,29 +331,32 @@ html{scroll-behavior:smooth}
   ];
   const groups = [
     {id:"A",title:"A. Outstanding vendor balances",c:"var(--navy)",essential:true,items:[
-      ["bal_dj","DJ (dinner)","50% balance"],["bal_mc","MC (dinner)","50% balance"],
-      ["bal_deco","Decoration","20% balance"],["bal_lasma","LASMA officials","Full amount"]]},
-    {id:"B",title:"B. Must-haves",c:"var(--green)",essential:true,items:[
-      ["must_photo","Photography booth",""],["must_med","Medicals & ambulance",""],
-      ["must_grill","After-party grills",""],["must_hype","Hype man",""]]},
+      ["bal_mc","MC (dinner)","50% balance"],["bal_lasma","LASMA officials","Full amount"]]},
+    {id:"B",title:"B. New commitments",c:"var(--green)",essential:true,items:[
+      ["new_board","Digital board for the school","Agreed cost",1000000],["new_bites","Day 1 mini bites and water","Sponsored by the set"],
+      ["new_gifts","Mock gifts for recognition winners","Chuks checking options"]]},
     {id:"C",title:"C. Nice-to-haves",c:"var(--gold)",essential:false,items:[
       ["nice_keyrings","Key rings",""],["nice_souvenirs","Souvenirs",""],
       ["nice_karaoke","Karaoke",""],["nice_bouncers","Bouncers",""]]}
   ];
   const actions = [
     ["a1","Olamide","Prepare the remaining-budget breakdown: must-haves, nice-to-haves, costs, totals and shortfall"],
-    ["a2","Chuks","Finalise the Day 1 venue (VI Phase 1 or Ikoyi) so the detailed flyer can be designed and shared"],
+    ["a2","Chuks","Finalise the Day 1 venue so the detailed flyer can be designed and shared (done: Oasis Pool Bar, Eko Atlantic)"],
     ["a3","Chukwudi","Draft the recognition categories in a shared drive for committee review"],
     ["a4","Acharmer","Write a reconciliation speech to read before the closing remarks"],
     ["a5","Ene","Finalise the backdrop design and share with the group"],
-    ["a6","Ene","Agree the colour of the day with the vendor and share with the group"],
+    ["a6","Ene","Agree the colour of the day with the vendor and share with the group (done: black, gold and off-white)"],
     ["a7","Chuks & Ene","Brief the games master: short games per house colour, officials awarding points, winning house announced at the end"],
     ["a8","Chuks & Ene","Brief the MC on dinner time management and more table and ice-breaker games"],
     ["a9","Chuks & Ene","Share the agreed program of events with the MC for sign-off"],
     ["a10","Olamide","Collect the yearbook from Wise and compile the names for the backdrop (share with Ene)"],
     ["a11","Acharmer & Tosin","Compile the pictures and videos for Down memory lane"],
     ["a12","Chukwudi","Ask the group for volunteers to briefly share a life lesson or story at the dinner, and list them"],
-    ["a13","Chukwudi","Ask the group for anyone willing to perform at the dinner"]
+    ["a13","Chukwudi","Ask the group for anyone willing to perform at the dinner"],
+    ["a14","Chuks","Check for mock gifts to present to recognition winners"],
+    ["a15","TBD","Post the voting link for the recognition categories on Thursday 10 December"],
+    ["a16","Benin alumni","Present the digital board to the school and send photos and videos before the reunion"],
+    ["a17","Event coordinator","Meet all vendors at the venue a day before the event"]
   ];
   const STATUSES = ["Not started","In progress","Done"];
   const dinner = [
@@ -353,7 +369,7 @@ html{scroll-behavior:smooth}
     ["","Performance","Volunteers being sought"],
     ["","Games, coordinated by the MC",""],
     ["","Recognition of excos; introduce elections for a one-year president","Chukwudi"],
-    ["","Recognition winners announced by individuals called out on the day",""],
+    ["","Recognition awards, in rounds across the evening: each winner announced by an individual called out on the day","Mock gifts: Chuks"],
     ["","Shared stories and life lessons, 5 to 10 minutes each","Speakers listed in advance"],
     ["","Reconciliation speech","Acharmer"],
     ["","Closing remarks","Chiamaka"],
@@ -361,8 +377,10 @@ html{scroll-behavior:smooth}
     ["10:00 PM","After party","","var(--maroon)",true]
   ];
   const questions = [
-    ["q1","Day 1 venue still TBD (Day 2 confirmed: Syrian Club, Ikoyi)"],
-    ["q2","Is the ₦2.1M balance enough to cover the outstanding vendor balances and must-haves? (see Budget)"],
+    ["q2","What is the balance now, after the latest payments (DJs, decor, violinist, canapés, grills, ambulance, photography, hype man)? Is it enough for the remaining budget?"],
+    ["q7","Who posts the recognition voting link on Thursday?"],
+    ["q8","Who coordinates the Benin alumni for the digital board presentation, and by what date do we need the photos and videos?"],
+    ["q9","Where in the dinner program do the digital board photos and videos play?"],
     ["q3","Which nice-to-haves, if any, can we afford?"],
     ["q4","Dinner timings after 7:00 PM, to be set with the MC"],
     ["q5","Confirm Lexy will tell Down memory lane with Tosin"],
@@ -394,12 +412,13 @@ html{scroll-behavior:smooth}
     const h=el("header"); h.append(el("h3",null,g.title));
     if(!g.essential){ h.append(el("span","pill warn","Optional")); }
     box.append(h);
-    g.items.forEach(([key,label,hint])=>{
+    g.items.forEach(([key,label,hint,def])=>{
       const row=el("div","brow");
       const lab=el("label",null,label); lab.htmlFor="c-"+key;
       if(hint){ lab.append(el("small",null,hint)); }
       const m=el("div","money"); m.append(el("span",null,"₦"));
       const inp=document.createElement("input"); inp.type="text"; inp.inputMode="numeric"; inp.id="c-"+key; inp.placeholder="0"; inp.autocomplete="off";
+      if(def){ state.costs[key]=def; inp.value=def.toLocaleString("en-NG"); }
       inputs[key]=inp; m.append(inp); row.append(lab,m); box.append(row);
       inp.addEventListener("input",()=>{
         const n = parseNum(inp.value); state.costs[key]=n; recalc(); queueSave(key);
